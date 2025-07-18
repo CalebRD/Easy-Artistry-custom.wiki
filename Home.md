@@ -1,2 +1,2 @@
-Welcome to the Easy-Artistry-custom wiki!
-## TODO: Replace this with a proper home page ##
+# Welcome to the Easy-Artistry-custom wiki!
+To get started! Go to [Front-End Dev Setup]
