@@ -59,9 +59,13 @@ conda env
 
 
 conda create -n easy_art python=3.10 -y && conda activate easy_art
+
 PyTorch – pick one
+
 CUDA 12 → pip install --index-url https://download.pytorch.org/whl/cu121 torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2
+
 CPU → pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision torchaudio
+
 other version： go to https://pytorch.org/get-started/locally/ and select the correct version.
 
 Deps
