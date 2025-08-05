@@ -18,7 +18,7 @@ Unified outputs: local SD returns absolute PNG paths (under ./outputs/); cloud/D
 
 **What you can do now**
 
-Follow [[Setup]] to launch local A1111 (CPU OK) and run a smoke test via backend_main.py.
+Follow [[Setup]] to launch local A1111 (Both Gpu and CPU only) and run a smoke test via backend_main.py.
 
 Use [[Backend Files & APIs]]: call
 start_local_server() → generate_image_from_prompt(...) → (optional) switch_local_model(...) → stop_local_server().
