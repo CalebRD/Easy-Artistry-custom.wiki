@@ -12,14 +12,16 @@ bash
 git clone https://github.com/CalebRD/Easy-Artistry-custom.git
 
 2) Create & activate the conda environment
-bash
+
 conda create -n easy_art python=3.10 -y
+
 conda activate easy_art
+
 3) Run the installer script
 Linux / macOS / WSL:
 
-bash
 bash setup_unix.sh
+
 The script will:
 
 Detect GPU/CPU and install matching PyTorch (GPU first, fallback to CPU)
@@ -35,8 +37,8 @@ powershell
 Set-ExecutionPolicy -Scope Process RemoteSigned
 Then run:
 
-powershell
 .\setup_windows.ps1
+
 It performs the same steps as the Unix script (including GPU/CPU detection).
 
 Note: If corporate network blocks some downloads, manually fetch missing packages/models and re-run the script.
