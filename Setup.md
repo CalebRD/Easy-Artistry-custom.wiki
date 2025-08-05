@@ -10,7 +10,9 @@ Recommended Python 3.10 (the script will create the venv)
 1) Clone the repo
 bash
 git clone https://github.com/CalebRD/Easy-Artistry-custom.git
+
 cd <repo-root>
+
 2) Create & activate the conda environment
 bash
 conda create -n easy_art python=3.10 -y
