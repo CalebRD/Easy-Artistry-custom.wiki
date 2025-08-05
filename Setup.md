@@ -53,3 +53,35 @@ bash
 python program_main/backend_main.py
 Enter a short description; the generated image will open automatically.
 Local SD returns absolute PNG file paths; Cloud/DALL·E return URLs.
+
+Quick Steps
+conda env
+
+
+conda create -n easy_art python=3.10 -y && conda activate easy_art
+PyTorch – pick one
+CUDA 12 → pip install --index-url https://download.pytorch.org/whl/cu121 torch==2.2.2 torchvision==0.17.2 torchaudio==2.2.2
+CPU → pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision torchaudio
+other version： go to https://pytorch.org/get-started/locally/ and select the correct version.
+
+Deps
+
+pip install numpy==1.26.4 scipy==1.11.4 pandas==1.5.3 matplotlib==3.7.2 \
+            kiwisolver==1.4.5 orjson==3.9.10 fastapi gradio==3.41.2 uvicorn \
+            pillow==9.5.0 tqdm transformers==4.39.3 diffusers==0.27.2 \
+            accelerate==0.27.2 pyyaml addict safetensors==0.4.2 \
+            requests psutil python-dotenv
+Clone A1111
+
+
+git clone --depth 1 https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
+Download model
+
+
+curl -L -o stable-diffusion-webui/models/Stable-diffusion/v1-5-pruned.safetensors \
+https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.safetensors
+Run
+
+
+python program_main/serve_local_sd.py --port 7860
+python program_main/backend_main.py    # smoke test
